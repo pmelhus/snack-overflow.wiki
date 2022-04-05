@@ -1,4 +1,4 @@
 Welcome to the snack-overflow wiki!
 
 
-[MVP Feature List](./mvps)
+[MVP Feature List](./mvp-feature-list)
