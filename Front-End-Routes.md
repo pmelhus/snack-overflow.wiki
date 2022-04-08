@@ -57,9 +57,7 @@ DELETE /questions/:id
 DELETE /questions/:id/answers/:id
 PUT /questions/:id
 PUT /questions/:id/answers/:id
-POST /questions/:id/answers/:id/votes
-DELETE /questions/:id/answers/:id/votes/:id
-PUT /questions/:id/answers/:id/votes/:id
+
 
 
 
