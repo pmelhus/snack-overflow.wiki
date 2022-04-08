@@ -60,8 +60,14 @@
 * I am able to see answers this user has given.
 * I am able to order both questions and answers by recency and by score.
 
-
+## As an interested user, I want to view questions so I can either find answers to questions I may already have or provide answers to questions I know the answer to.
 ### _(reading questions)_
+* I am able to view the most recently asked questions across all topics on the home page.
+* I am able to search through questions by keywords.
+* I am able to see how many answers any given question has. 
+* I am able to click on the title of a question in order to view the answers others have already provided.
+* BONUS I am able to search through questions based on their tags.
+
 
 ### _(reading answers)_
 
