@@ -58,6 +58,10 @@ This page displays a list of questions posted by users.
 * POST /answers/:id/delete
 * POST /questions/:id/edit
 
+# API routes
+
+* PUT /api/answers/:id
+* DELETE /api/answers/:id
 
 
 
