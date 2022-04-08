@@ -55,10 +55,11 @@
 * I am able to click on a user's name in any question or answer in order to access their profile page.
 * I am able to view their activity and profile in separate in separate tabs
 * I am able to see a single user's site activity.
-** I am able to see questions this user has asked.
-** I am able to see answers this user has given.
-** I am able to order both questions and answers by recency and by score.
 * I am able to see a single user's profile information.
+* I am able to see questions this user has asked.
+* I am able to see answers this user has given.
+* I am able to order both questions and answers by recency and by score.
+
 
 ### _(reading questions)_
 
