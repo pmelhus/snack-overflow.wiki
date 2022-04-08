@@ -1,7 +1,10 @@
-### _(creating a profile)_
-## As an unauthorized user, I want to be able to sign up for Snack Overflow via a signup form, so that I can access this website.
+[CREATE](./user-stories#create)
+# CREATE
 
-### Acceptance Criteria
+## As an unauthorized user, I want to be able to sign up for Snack Overflow via a signup form, so that I can access this website.
+### _(creating a profile)_
+
+### **Acceptance Criteria**
 
 * User can access a registration page through a link on the home page.
 * Button on homepage that redirects user to form
@@ -10,9 +13,8 @@
 * User can access their information and profile via the User table (with proper credentials)
 * User is now able to sign in and view questions/answers
 
-### _(asking questions)_ 
 ## As a logged-in user, I want to be able to ask a question so I can gather ideas about new snacks or perfecting snack recipes.
-
+### _(asking questions)_ 
 ### Acceptance Criteria
 
 * User are redirected to '/questions/ask' through button in the header of the main page.
@@ -27,4 +29,4 @@
 ### _(answering questions)_
 
 
-(voting on answers)
+### _(voting on answers)_
