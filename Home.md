@@ -5,4 +5,3 @@ Welcome to the snack-overflow wiki!
 
 [User Stories](./user-stories)
 
-[Create](./user-stories/create)
