@@ -66,9 +66,54 @@
 * I am able to search through questions by keywords.
 * I am able to see how many answers any given question has. 
 * I am able to click on the title of a question in order to view the answers others have already provided.
+* I am able to see the date/time the question was posted.
 * BONUS I am able to search through questions based on their tags.
 
 
 ### _(reading answers)_
+* I am able to view the highest voted answers for a question on that questions page.
+* I am able to see how many answers any given question has. 
+* I am able to view the answers when I access a questions page.
+* I am able to see the date/time the answer was posted.
 
 ### _(reading votes)_
+* I am able to see the scores of the answers when I access a question page.
+
+# UPDATE
+## As an authorized user I may want to edit a question/answer/vote.
+
+### _(updating questions)_
+* I am able to edit a question that I asked. 
+* I am able to select from the answers to a question I have asked and give it a status of 'verified'.
+* I am only able to edit a certain amount of characters in a question body after the question has been answered.
+
+### _(updating answers)_ 
+* I am able to update an answer i posted
+* I am not able to edit an answer after its been verified.
+
+### _(updating votes)_
+* I am able to change a previously generated vote to the opposite (+2/-2 user score)
+
+### DELETE
+## As an authorized user I may want to delete questions/answers/votes because the same question/answer had been asked before.
+
+### _(deleting questions)_
+* I am able to destroy a question I have posted
+* I receive a confirmations prompt before the operation is completed
+
+### _(deleting answers)_
+* I am able to destroy an answer I have created
+* I receive a confirmations prompt before the operation is completed
+
+### _(deleting votes)_
+* I am able to destroy a previously generated vote by clicking on it again (+1/-1 user score)
+
+### _(deleting account)_
+* I am able to delete my account
+* I receive a confirmations prompt before the operation is completed
+
+
+
+
+
+
