@@ -1,5 +1,5 @@
 ### _(creating a profile)_
-## As an unauthorized user, I want to be able to sign up for Snack Overflow via a signup form, so that I can access this delicious website.
+## As an unauthorized user, I want to be able to sign up for Snack Overflow via a signup form, so that I can access this website.
 
 ### Acceptance Criteria
 
@@ -11,7 +11,7 @@
 * User is now able to sign in and view questions/answers
 
 ### _(asking questions)_ 
-## As a logged-in user, I want to be able to ask a question so I can perfect my snack game
+## As a logged-in user, I want to be able to ask a question so I can gather ideas about new snacks or perfecting snack recipes.
 
 ### Acceptance Criteria
 
@@ -24,8 +24,7 @@
 * User can click cancel to redirect to the home page.
 * User is redirected to the home page.
 
+### _(answering questions)_
 
-
-(answering questions)
 
 (voting on answers)
