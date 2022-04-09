@@ -60,10 +60,20 @@ This page displays a list of questions posted by users.
 
 # API routes
 
+## Answers
+
+A logged-in user may delete and update their answers dynamically on the page without causing a refresh/redirect.
+
 * PUT /api/answers/:id
 * DELETE /api/answers/:id
 
+## Votes
 
+A logged-in user may post, delete, and update their vote dynamically on the page without causing a refresh/redirect.
+
+* POST /api/votes
+* DELETE /api/votes/:id
+* PUT /api/votes/:id
 
 
 
