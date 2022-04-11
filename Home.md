@@ -7,3 +7,5 @@ Welcome to the snack-overflow wiki!
 
 [Front End Routes](./front-end-routes)
 
+[API Documentation](./api-documentation)
+
