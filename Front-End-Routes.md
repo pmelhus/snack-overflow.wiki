@@ -53,9 +53,10 @@ This page displays a list of questions posted by users.
 ## Individual Question page
 
 * GET /questions
-* POST /answers
+* POST /answers/:id/edit
 * POST /questions/:id/delete
 * POST /questions/:id/edit
+
 
 # API routes
 
@@ -63,7 +64,7 @@ This page displays a list of questions posted by users.
 
 A logged-in user may delete and create their answers dynamically on the page without causing a refresh/redirect.
 
-* POST /api/answers/:id
+* POST /api/answers
 * DELETE /api/answers/:id
 
 ## Votes
