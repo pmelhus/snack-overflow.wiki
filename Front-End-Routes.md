@@ -55,16 +55,15 @@ This page displays a list of questions posted by users.
 * GET /questions
 * POST /answers
 * POST /questions/:id/delete
-* POST /answers/:id/delete
 * POST /questions/:id/edit
 
 # API routes
 
 ## Answers
 
-A logged-in user may delete and update their answers dynamically on the page without causing a refresh/redirect.
+A logged-in user may delete and create their answers dynamically on the page without causing a refresh/redirect.
 
-* PUT /api/answers/:id
+* POST /api/answers/:id
 * DELETE /api/answers/:id
 
 ## Votes
