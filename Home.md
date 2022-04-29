@@ -9,5 +9,3 @@ Welcome to the snack-overflow wiki!
 
 [API Documentation](./api-documentation)
 
-[DB Schema](./db-schema)
-
